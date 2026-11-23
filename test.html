@@ -83,6 +83,15 @@
     ];
     if (location.protocol === 'https:') sampleCookie.push('Secure');
     document.cookie = sampleCookie.join('; ');
+
+    const sampleThemeCookie = [
+      'site_theme=light',
+      'Max-Age=31536000',
+      'Path=/',
+      'SameSite=Lax'
+    ];
+    if (location.protocol === 'https:') sampleThemeCookie.push('Secure');
+    document.cookie = sampleThemeCookie.join('; ');
   </script>
 
   <!--
